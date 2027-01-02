@@ -9,7 +9,7 @@ Windows x64 build of the Wakey application.
 | `WakeyLoader.exe` | 3,052,032 bytes |
 | `WakeyUI.exe` | 3,052,032 bytes |
 | `WakeyLauncher.exe` | 357,376 bytes |
-| `Module.dll` | 25,518,592 bytes |
+| `Module.dll` | 25,543,168 bytes |
 | `decompiler.exe` | 16,313,856 bytes |
 
 ## Checksums
