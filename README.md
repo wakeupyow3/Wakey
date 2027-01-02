@@ -1,23 +1,27 @@
 # Wakey
 
-Windows x64 build of the Wakey application.
+Windows x64 build of the Wakey application — single self-contained executable.
 
 ## Files
 
 | File | Size |
 | --- | --- |
-| `WakeyLoader.exe` | 3,052,032 bytes |
-| `WakeyUI.exe` | 3,052,032 bytes |
-| `WakeyLauncher.exe` | 357,376 bytes |
-| `Module.dll` | 25,543,168 bytes |
-| `decompiler.exe` | 16,313,856 bytes |
+| `Wakey.exe` | 53,870,080 bytes |
+
+`Wakey.exe` packs everything it needs; no extra files required next to it.
+
+## Usage
+
+1. Download `Wakey.exe`.
+2. Run it. First launch may show a Windows SmartScreen prompt because the build is not code-signed — choose **More info → Run anyway**.
+3. `Wakey.exe --help` lists the command-line flags (`--install-emulator`, `--uninstall-emulator`, `--verify-pack`).
 
 ## Checksums
 
-SHA-256 hashes for every file are in [`SHA256SUMS.txt`](SHA256SUMS.txt).
+SHA-256 hash for `Wakey.exe` is in [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 ```text
-certutil -hashfile WakeyLoader.exe SHA256
+certutil -hashfile Wakey.exe SHA256
 ```
 
 ## Releases
@@ -27,5 +31,4 @@ Versioned builds and checksums are published on the
 
 ## Requirements
 
-- Windows 10/11 x64
-- Microsoft Visual C++ Redistributable 2015-2022 (x64)
+- Windows 10 / 11 x64
